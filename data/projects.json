@@ -5,5 +5,14 @@
         "description": "This is a test project.",
         "owner": "Jules",
         "collaborators": []
+    },
+    {
+        "id": "74a1a068-0c53-4c63-85f8-5fca6cc31070",
+        "name": "AI Assistant",
+        "description": "A highly advanced AI assistant for software engineering tasks.",
+        "owner": "Jules",
+        "collaborators": [
+            "User"
+        ]
     }
 ]
