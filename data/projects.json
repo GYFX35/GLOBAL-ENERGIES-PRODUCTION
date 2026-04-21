@@ -1,18 +1,60 @@
 [
     {
-        "id": "897c9138-f806-4958-9494-1f570c61f697",
-        "name": "My First Project",
-        "description": "This is a test project.",
+        "id": "e1a2b3c4-d5e6-4f7g-8h9i-0j1k2l3m4n5o",
+        "name": "Solar Grid Expansion",
+        "description": "Expanding solar energy access to rural communities in Sub-Saharan Africa.",
+        "owner": "Sarah Chen",
+        "category": "Energies",
+        "collaborators": [
+            "Marcus Miller"
+        ]
+    },
+    {
+        "id": "f2b3c4d5-e6f7-g8h9-i0j1-k2l3m4n5o6p",
+        "name": "Smart Irrigation Systems",
+        "description": "Implementing IoT-based irrigation to optimize water usage in arid regions.",
+        "owner": "David Kim",
+        "category": "Water",
+        "collaborators": []
+    },
+    {
+        "id": "g3c4d5e6-f7g8-h9i0-j1k2-l3m4n5o6p7q",
+        "name": "Global Health Tracker",
+        "description": "Mobile application for tracking and improving health accessibility in remote areas.",
+        "owner": "Elena Rodriguez",
+        "category": "Health Accessibility",
+        "collaborators": [
+            "Sarah Chen"
+        ]
+    },
+    {
+        "id": "h4d5e6f7-g8h9-i0j1-k2l3-m4n5o6p7q8r",
+        "name": "FinTech for All",
+        "description": "Providing financial assistance and micro-loans for social startups.",
+        "owner": "John Smith",
+        "category": "Startup Assistance",
+        "collaborators": []
+    },
+    {
+        "id": "i5e6f7g8-h9i0-j1k2-l3m4-n5o6p7q8r9s",
+        "name": "Tech for Teachers",
+        "description": "Training and equipment for teachers in underserved communities.",
+        "owner": "Amina Okafor",
+        "category": "Education",
+        "collaborators": []
+    },
+    {
+        "id": "50cd7538-9754-44cf-bcea-67b581ce11c9",
+        "name": "Clean Water Initiative",
+        "description": "Providing clean water to local schools.",
         "owner": "Jules",
         "collaborators": []
     },
     {
-        "id": "74a1a068-0c53-4c63-85f8-5fca6cc31070",
-        "name": "AI Assistant",
-        "description": "A highly advanced AI assistant for software engineering tasks.",
+        "id": "a34efb6d-14c0-4b08-8b6b-0965085c7954",
+        "name": "Clean Water Initiative",
+        "description": "Providing clean water to local schools.",
         "owner": "Jules",
-        "collaborators": [
-            "User"
-        ]
+        "collaborators": []
     }
 ]

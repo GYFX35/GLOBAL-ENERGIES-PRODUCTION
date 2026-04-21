@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ProCollab | Project Collaboration Hub</title>
+    <title>procollab | Project Collaboration Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -22,7 +22,7 @@
                         <div class="bg-indigo-600 p-2 rounded-lg mr-3">
                             <i class="fas fa-project-diagram text-white text-xl"></i>
                         </div>
-                        <span class="text-xl font-bold text-slate-800 tracking-tight">ProCollab</span>
+                        <span class="text-xl font-bold text-slate-800 tracking-tight">procollab</span>
                     </div>
                 </div>
                 <div class="flex items-center">
@@ -87,6 +87,17 @@
                                 <input type="text" id="project-owner" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm p-2 border" placeholder="Your name" required>
                             </div>
                             <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Category</label>
+                                <select id="project-category" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm p-2 border" required>
+                                    <option value="Energies">Energies</option>
+                                    <option value="Water">Water</option>
+                                    <option value="Education">Education</option>
+                                    <option value="Health Accessibility">Health Accessibility</option>
+                                    <option value="Startup Assistance">Startup Assistance</option>
+                                    <option value="General">General</option>
+                                </select>
+                            </div>
+                            <div>
                                 <label class="block text-sm font-medium text-slate-700 mb-1">Description</label>
                                 <textarea id="project-description" rows="3" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm p-2 border" placeholder="What is this project about?"></textarea>
                             </div>
@@ -104,9 +115,14 @@
                                 <h2 id="project-details-name" class="text-2xl font-bold text-white leading-tight"></h2>
                                 <button onclick="hideRightPanel()" class="text-white/80 hover:text-white"><i class="fas fa-times"></i></button>
                             </div>
-                            <p id="project-details-owner-badge" class="mt-2 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/20 text-white border border-white/30">
-                                <i class="fas fa-user-circle mr-1"></i> <span id="project-details-owner"></span>
-                            </p>
+                            <div class="flex gap-2 mt-2">
+                                <p id="project-details-owner-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/20 text-white border border-white/30">
+                                    <i class="fas fa-user-circle mr-1"></i> <span id="project-details-owner"></span>
+                                </p>
+                                <p id="project-details-category-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-100 text-indigo-700 border border-indigo-200">
+                                    <i id="project-details-category-icon" class="fas fa-tag mr-1"></i> <span id="project-details-category"></span>
+                                </p>
+                            </div>
                         </div>
 
                         <div class="p-6 space-y-6">
@@ -161,6 +177,17 @@
             document.querySelectorAll('.project-card').forEach(c => c.classList.remove('border-indigo-500', 'ring-1', 'ring-indigo-500'));
         }
 
+        function getCategoryIcon(category) {
+            switch(category) {
+                case 'Energies': return 'fa-bolt';
+                case 'Water': return 'fa-tint';
+                case 'Education': return 'fa-graduation-cap';
+                case 'Health Accessibility': return 'fa-hand-holding-medical';
+                case 'Startup Assistance': return 'fa-briefcase';
+                default: return 'fa-folder';
+            }
+        }
+
         function showCreateForm() {
             projectDetailsContainer.classList.add('hidden');
             panelPlaceholder.classList.add('hidden');
@@ -189,13 +216,15 @@
                         projectElement.className = `project-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all cursor-pointer group ${selectedProjectId === project.id ? 'border-indigo-500 ring-1 ring-indigo-500' : ''}`;
                         projectElement.onclick = () => viewProject(project.id);
 
+                        const categoryIcon = getCategoryIcon(project.category);
+
                         projectElement.innerHTML = `
                             <div class="flex justify-between items-start mb-3">
                                 <div class="bg-indigo-50 p-2 rounded-lg group-hover:bg-indigo-100 transition-colors">
-                                    <i class="fas fa-folder text-indigo-600"></i>
+                                    <i class="fas ${categoryIcon} text-indigo-600"></i>
                                 </div>
-                                <span class="text-slate-400 group-hover:text-indigo-600 transition-colors text-xs">
-                                    <i class="fas fa-chevron-right"></i>
+                                <span class="px-2 py-1 bg-slate-100 text-slate-500 text-[10px] font-bold uppercase rounded-md tracking-wider">
+                                    ${project.category || 'General'}
                                 </span>
                             </div>
                             <h3 class="font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">${project.name}</h3>
@@ -231,6 +260,10 @@
                 document.getElementById('project-details-name').textContent = project.name;
                 document.getElementById('project-details-description').textContent = project.description || 'No description provided.';
                 document.getElementById('project-details-owner').textContent = project.owner;
+                document.getElementById('project-details-category').textContent = project.category || 'General';
+
+                const iconEl = document.getElementById('project-details-category-icon');
+                iconEl.className = 'fas ' + getCategoryIcon(project.category) + ' mr-1';
 
                 const collabList = document.getElementById('project-details-collaborators-list');
                 collabList.innerHTML = '';
@@ -261,13 +294,14 @@
             e.preventDefault();
             const name = document.getElementById('project-name').value;
             const owner = document.getElementById('project-owner').value;
+            const category = document.getElementById('project-category').value;
             const description = document.getElementById('project-description').value;
 
             try {
                 const response = await fetch('/projects', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ name, owner, description })
+                    body: JSON.stringify({ name, owner, category, description })
                 });
 
                 if (response.ok) {
