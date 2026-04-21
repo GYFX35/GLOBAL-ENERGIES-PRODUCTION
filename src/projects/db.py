@@ -34,6 +34,21 @@ def load_projects():
         if "collaborators" not in project:
             project["collaborators"] = []
             updated = True
+        if "category" not in project:
+            project["category"] = "Energies"
+            updated = True
+        if "status" not in project:
+            project["status"] = "Planning"
+            updated = True
+        if "technical_details" not in project:
+            project["technical_details"] = {}
+            updated = True
+        if "financial_breakdown" not in project:
+            project["financial_breakdown"] = {}
+            updated = True
+        if "partners" not in project:
+            project["partners"] = []
+            updated = True
 
     if updated:
         save_projects(projects_data)
