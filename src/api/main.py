@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '../.
 
 from flask import Flask, request, jsonify, send_from_directory
 from src.projects.models import Project
-from src.projects.db import load_projects, add_project, get_project, add_collaborator
+from src.projects.db import load_projects, add_project, get_project, add_collaborator, add_funding
 
 app = Flask(__name__, static_folder=os.path.abspath('src/frontend'))
 
@@ -17,7 +17,10 @@ def create_project():
     project = Project(
         name=data["name"],
         description=data.get("description", ""),
-        owner=data["owner"]
+        owner=data["owner"],
+        energy_type=data.get("energy_type", "General"),
+        region=data.get("region", "Global"),
+        funding_goal=float(data.get("funding_goal", 0))
     )
     add_project(project)
     return jsonify(project.to_dict()), 201
@@ -46,6 +49,22 @@ def add_project_collaborator(project_id):
 
     add_collaborator(project_id, data["collaborator"])
     return jsonify({"message": "Collaborator added successfully"})
+
+@app.route("/projects/<project_id>/fund", methods=["POST"])
+def fund_project(project_id):
+    data = request.get_json()
+    if not data or "amount" not in data:
+        return jsonify({"error": "Missing amount"}), 400
+
+    try:
+        amount = float(data["amount"])
+    except ValueError:
+        return jsonify({"error": "Invalid amount"}), 400
+
+    project = add_funding(project_id, amount)
+    if project:
+        return jsonify(project)
+    return jsonify({"error": "Project not found"}), 404
 
 @app.route('/')
 def serve_index():

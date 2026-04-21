@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ProCollab | Project Collaboration Hub</title>
+    <title>Global Energies Collab | Project Collaboration Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
         body { font-family: 'Inter', sans-serif; }
         .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
-        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #334155 100%); }
+        .energy-gradient { background: linear-gradient(135deg, #059669 0%, #10b981 100%); }
     </style>
 </head>
 <body class="bg-slate-50 min-h-screen">
@@ -19,10 +20,10 @@
             <div class="flex justify-between h-16">
                 <div class="flex items-center">
                     <div class="flex-shrink-0 flex items-center">
-                        <div class="bg-indigo-600 p-2 rounded-lg mr-3">
-                            <i class="fas fa-project-diagram text-white text-xl"></i>
+                        <div class="bg-emerald-600 p-2 rounded-lg mr-3">
+                            <i class="fas fa-leaf text-white text-xl"></i>
                         </div>
-                        <span class="text-xl font-bold text-slate-800 tracking-tight">ProCollab</span>
+                        <span class="text-xl font-bold text-slate-800 tracking-tight">Global Energies Collab</span>
                     </div>
                 </div>
                 <div class="flex items-center">
@@ -80,18 +81,49 @@
                         <form id="create-project-form" class="p-6 space-y-4">
                             <div>
                                 <label class="block text-sm font-medium text-slate-700 mb-1">Project Name</label>
-                                <input type="text" id="project-name" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm p-2 border" placeholder="Enter project name" required>
+                                <input type="text" id="project-name" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm p-2 border" placeholder="Enter project name" required>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-1">Energy Type</label>
+                                    <select id="project-energy-type" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm p-2 border">
+                                        <option value="Solar">Solar</option>
+                                        <option value="Wind">Wind</option>
+                                        <option value="Hydro">Hydro</option>
+                                        <option value="Geothermal">Geothermal</option>
+                                        <option value="Nuclear">Nuclear</option>
+                                        <option value="Hydrogen">Hydrogen</option>
+                                        <option value="Biomass">Biomass</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-1">Region</label>
+                                    <select id="project-region" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm p-2 border">
+                                        <option value="Global">Global</option>
+                                        <option value="Africa">Africa</option>
+                                        <option value="Asia">Asia</option>
+                                        <option value="Europe">Europe</option>
+                                        <option value="North America">North America</option>
+                                        <option value="South America">South America</option>
+                                        <option value="Oceania">Oceania</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Funding Goal ($)</label>
+                                <input type="number" id="project-funding-goal" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm p-2 border" placeholder="e.g. 50000" min="0">
                             </div>
                             <div>
                                 <label class="block text-sm font-medium text-slate-700 mb-1">Owner</label>
-                                <input type="text" id="project-owner" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm p-2 border" placeholder="Your name" required>
+                                <input type="text" id="project-owner" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm p-2 border" placeholder="Your name" required>
                             </div>
                             <div>
                                 <label class="block text-sm font-medium text-slate-700 mb-1">Description</label>
-                                <textarea id="project-description" rows="3" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm p-2 border" placeholder="What is this project about?"></textarea>
+                                <textarea id="project-description" rows="3" class="block w-full border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm p-2 border" placeholder="What is this energy project about?"></textarea>
                             </div>
                             <div class="flex gap-2 pt-2">
-                                <button type="submit" class="flex-1 bg-indigo-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-indigo-700 transition-colors shadow-sm">Create</button>
+                                <button type="submit" class="flex-1 bg-emerald-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-emerald-700 transition-colors shadow-sm">Create Project</button>
                                 <button type="button" onclick="hideRightPanel()" class="bg-slate-100 text-slate-600 px-4 py-2 rounded-lg font-medium hover:bg-slate-200 transition-colors">Cancel</button>
                             </div>
                         </form>
@@ -99,17 +131,47 @@
 
                     <!-- Project Details View -->
                     <div id="project-details-container" class="hidden bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden">
-                        <div class="gradient-bg px-6 py-6">
+                        <div id="project-details-header" class="energy-gradient px-6 py-6">
                             <div class="flex justify-between items-start">
                                 <h2 id="project-details-name" class="text-2xl font-bold text-white leading-tight"></h2>
                                 <button onclick="hideRightPanel()" class="text-white/80 hover:text-white"><i class="fas fa-times"></i></button>
                             </div>
-                            <p id="project-details-owner-badge" class="mt-2 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/20 text-white border border-white/30">
-                                <i class="fas fa-user-circle mr-1"></i> <span id="project-details-owner"></span>
-                            </p>
+                            <div class="flex flex-wrap gap-2 mt-3">
+                                <span id="project-details-energy-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/20 text-white border border-white/30">
+                                    <i class="fas fa-bolt mr-1"></i> <span id="project-details-energy-type"></span>
+                                </span>
+                                <span id="project-details-region-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/20 text-white border border-white/30">
+                                    <i class="fas fa-globe mr-1"></i> <span id="project-details-region"></span>
+                                </span>
+                                <span id="project-details-owner-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/20 text-white border border-white/30">
+                                    <i class="fas fa-user-circle mr-1"></i> <span id="project-details-owner"></span>
+                                </span>
+                            </div>
                         </div>
 
                         <div class="p-6 space-y-6">
+                            <div>
+                                <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Financial Support</h4>
+                                <div class="bg-slate-50 rounded-lg p-4 border border-slate-100">
+                                    <div class="flex justify-between items-end mb-2">
+                                        <span id="project-funding-raised" class="text-lg font-bold text-slate-800">$0</span>
+                                        <span id="project-funding-target" class="text-xs text-slate-500">raised of $0 goal</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 rounded-full h-2 mb-4">
+                                        <div id="project-funding-bar" class="bg-emerald-500 h-2 rounded-full" style="width: 0%"></div>
+                                    </div>
+                                    <form id="fund-project-form" class="flex gap-2">
+                                        <div class="relative flex-1">
+                                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                                <span class="text-slate-400 text-sm">$</span>
+                                            </div>
+                                            <input type="number" id="fund-amount" class="block w-full pl-7 pr-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="Amount" required min="1">
+                                        </div>
+                                        <button type="submit" class="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors shadow-sm">Support</button>
+                                    </form>
+                                </div>
+                            </div>
+
                             <div>
                                 <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Description</h4>
                                 <p id="project-details-description" class="text-slate-600 text-sm leading-relaxed"></p>
@@ -127,7 +189,7 @@
                                             <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                                 <i class="fas fa-user-plus text-slate-400 text-xs"></i>
                                             </div>
-                                            <input type="text" id="collaborator-name" class="block w-full pl-9 pr-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-indigo-500 focus:border-indigo-500" placeholder="Add collaborator..." required>
+                                            <input type="text" id="collaborator-name" class="block w-full pl-9 pr-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="Add collaborator..." required>
                                         </div>
                                         <button type="submit" class="bg-slate-800 text-white px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-900 transition-colors">Add</button>
                                     </div>
@@ -158,7 +220,7 @@
             selectedProjectId = null;
 
             // Remove highlighting from any selected card
-            document.querySelectorAll('.project-card').forEach(c => c.classList.remove('border-indigo-500', 'ring-1', 'ring-indigo-500'));
+            document.querySelectorAll('.project-card').forEach(c => c.classList.remove('border-emerald-500', 'ring-1', 'ring-emerald-500'));
         }
 
         function showCreateForm() {
@@ -168,7 +230,7 @@
             selectedProjectId = null;
             document.getElementById('project-name').focus();
 
-            document.querySelectorAll('.project-card').forEach(c => c.classList.remove('border-indigo-500', 'ring-1', 'ring-indigo-500'));
+            document.querySelectorAll('.project-card').forEach(c => c.classList.remove('border-emerald-500', 'ring-1', 'ring-emerald-500'));
         }
 
         async function fetchProjects() {
@@ -186,24 +248,36 @@
                     projectsContainer.innerHTML = '';
                     projects.forEach(project => {
                         const projectElement = document.createElement('div');
-                        projectElement.className = `project-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all cursor-pointer group ${selectedProjectId === project.id ? 'border-indigo-500 ring-1 ring-indigo-500' : ''}`;
+                        projectElement.className = `project-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all cursor-pointer group ${selectedProjectId === project.id ? 'border-emerald-500 ring-1 ring-emerald-500' : ''}`;
                         projectElement.onclick = () => viewProject(project.id);
+
+                        const progress = project.funding_goal > 0 ? Math.min(100, (project.current_funding / project.funding_goal) * 100) : 0;
 
                         projectElement.innerHTML = `
                             <div class="flex justify-between items-start mb-3">
-                                <div class="bg-indigo-50 p-2 rounded-lg group-hover:bg-indigo-100 transition-colors">
-                                    <i class="fas fa-folder text-indigo-600"></i>
+                                <div class="bg-emerald-50 p-2 rounded-lg group-hover:bg-emerald-100 transition-colors">
+                                    <i class="fas fa-bolt text-emerald-600"></i>
                                 </div>
-                                <span class="text-slate-400 group-hover:text-indigo-600 transition-colors text-xs">
-                                    <i class="fas fa-chevron-right"></i>
-                                </span>
+                                <div class="flex gap-1">
+                                    <span class="px-2 py-0.5 bg-slate-100 text-slate-600 text-[10px] font-bold rounded uppercase">${project.energy_type}</span>
+                                </div>
                             </div>
-                            <h3 class="font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">${project.name}</h3>
+                            <h3 class="font-bold text-slate-800 group-hover:text-emerald-600 transition-colors">${project.name}</h3>
                             <p class="text-slate-500 text-sm mt-1 line-clamp-2">${project.description || 'No description provided.'}</p>
+
+                            <div class="mt-4">
+                                <div class="flex justify-between text-[10px] mb-1">
+                                    <span class="text-slate-400 font-medium">Funding Progress</span>
+                                    <span class="text-emerald-600 font-bold">${Math.round(progress)}%</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-1">
+                                    <div class="bg-emerald-500 h-1 rounded-full" style="width: ${progress}%"></div>
+                                </div>
+                            </div>
+
                             <div class="mt-4 flex items-center text-xs text-slate-400">
-                                <i class="fas fa-user-circle mr-1"></i>
-                                <span class="font-medium truncate">${project.owner}</span>
-                                <span class="mx-2">•</span>
+                                <i class="fas fa-globe mr-1"></i>
+                                <span class="font-medium mr-3">${project.region}</span>
                                 <i class="fas fa-users mr-1"></i>
                                 <span>${project.collaborators ? project.collaborators.length : 0}</span>
                             </div>
@@ -231,6 +305,16 @@
                 document.getElementById('project-details-name').textContent = project.name;
                 document.getElementById('project-details-description').textContent = project.description || 'No description provided.';
                 document.getElementById('project-details-owner').textContent = project.owner;
+                document.getElementById('project-details-energy-type').textContent = project.energy_type;
+                document.getElementById('project-details-region').textContent = project.region;
+
+                // Funding data
+                const fundingRaised = project.current_funding || 0;
+                const fundingGoal = project.funding_goal || 0;
+                document.getElementById('project-funding-raised').textContent = `$${fundingRaised.toLocaleString()}`;
+                document.getElementById('project-funding-target').textContent = `raised of $${fundingGoal.toLocaleString()} goal`;
+                const progress = fundingGoal > 0 ? Math.min(100, (fundingRaised / fundingGoal) * 100) : 0;
+                document.getElementById('project-funding-bar').style.width = `${progress}%`;
 
                 const collabList = document.getElementById('project-details-collaborators-list');
                 collabList.innerHTML = '';
@@ -262,12 +346,15 @@
             const name = document.getElementById('project-name').value;
             const owner = document.getElementById('project-owner').value;
             const description = document.getElementById('project-description').value;
+            const energy_type = document.getElementById('project-energy-type').value;
+            const region = document.getElementById('project-region').value;
+            const funding_goal = document.getElementById('project-funding-goal').value;
 
             try {
                 const response = await fetch('/projects', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ name, owner, description })
+                    body: JSON.stringify({ name, owner, description, energy_type, region, funding_goal })
                 });
 
                 if (response.ok) {
@@ -298,6 +385,26 @@
                 }
             } catch (error) {
                 console.error("Error adding collaborator:", error);
+            }
+        });
+
+        document.getElementById('fund-project-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const amount = document.getElementById('fund-amount').value;
+
+            try {
+                const response = await fetch(`/projects/${selectedProjectId}/fund`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ amount })
+                });
+
+                if (response.ok) {
+                    document.getElementById('fund-amount').value = '';
+                    viewProject(selectedProjectId);
+                }
+            } catch (error) {
+                console.error("Error funding project:", error);
             }
         });
 

@@ -4,7 +4,11 @@
         "name": "My First Project",
         "description": "This is a test project.",
         "owner": "Jules",
-        "collaborators": []
+        "collaborators": [],
+        "energy_type": "General",
+        "region": "Global",
+        "funding_goal": 0,
+        "current_funding": 0
     },
     {
         "id": "74a1a068-0c53-4c63-85f8-5fca6cc31070",
@@ -13,6 +17,32 @@
         "owner": "Jules",
         "collaborators": [
             "User"
-        ]
+        ],
+        "energy_type": "General",
+        "region": "Global",
+        "funding_goal": 0,
+        "current_funding": 0
+    },
+    {
+        "id": "83fb3c18-f3ec-4fe4-ac85-b34a8d526079",
+        "name": "Solar Farm",
+        "description": "A large scale solar farm.",
+        "owner": "Global Energies",
+        "collaborators": [],
+        "energy_type": "Solar",
+        "region": "Africa",
+        "funding_goal": 1000000.0,
+        "current_funding": 5000.0
+    },
+    {
+        "id": "54219dcc-6304-4131-b3e7-1757a7121c72",
+        "name": "Wind Farm Alpha",
+        "description": "A coastal wind farm project in Northern Europe.",
+        "owner": "Jane Doe",
+        "collaborators": [],
+        "energy_type": "Wind",
+        "region": "Europe",
+        "funding_goal": 500000.0,
+        "current_funding": 10000.0
     }
 ]

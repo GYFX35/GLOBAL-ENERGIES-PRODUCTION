@@ -15,6 +15,29 @@ def load_projects():
             projects_data = json.load(f)
         except json.JSONDecodeError:
             return []
+
+    # Ensure all projects have the required fields to avoid conflicts with older data
+    updated = False
+    for project in projects_data:
+        if "energy_type" not in project:
+            project["energy_type"] = "General"
+            updated = True
+        if "region" not in project:
+            project["region"] = "Global"
+            updated = True
+        if "funding_goal" not in project:
+            project["funding_goal"] = 0
+            updated = True
+        if "current_funding" not in project:
+            project["current_funding"] = 0
+            updated = True
+        if "collaborators" not in project:
+            project["collaborators"] = []
+            updated = True
+
+    if updated:
+        save_projects(projects_data)
+
     return projects_data
 
 def save_projects(projects):
@@ -41,3 +64,15 @@ def add_collaborator(project_id, collaborator):
                 project["collaborators"].append(collaborator)
             break
     save_projects(projects)
+
+def add_funding(project_id, amount):
+    projects = load_projects()
+    project_found = None
+    for project in projects:
+        if project["id"] == project_id:
+            project["current_funding"] = project.get("current_funding", 0) + amount
+            project_found = project
+            break
+    if project_found:
+        save_projects(projects)
+    return project_found
