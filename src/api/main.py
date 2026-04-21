@@ -5,8 +5,23 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '../.
 from flask import Flask, request, jsonify, send_from_directory
 from src.projects.models import Project
 from src.projects.db import load_projects, add_project, get_project, add_collaborator
+from src.supply_chain.service import get_supply_chain_status
+from src.logistics.service import get_logistics_info
+from src.business_dev.service import get_business_opportunities
 
 app = Flask(__name__, static_folder=os.path.abspath('src/frontend'))
+
+@app.route("/supply-chain", methods=["GET"])
+def supply_chain():
+    return jsonify(get_supply_chain_status())
+
+@app.route("/logistics", methods=["GET"])
+def logistics():
+    return jsonify(get_logistics_info())
+
+@app.route("/business-dev", methods=["GET"])
+def business_dev():
+    return jsonify(get_business_opportunities())
 
 @app.route("/projects", methods=["POST"])
 def create_project():
