@@ -1,7 +1,7 @@
 import uuid
 
 class Project:
-    def __init__(self, name, description, owner, collaborators=None, energy_type=None, region=None, funding_goal=0, current_funding=0, category=None, status=None, technical_details=None, financial_breakdown=None, partners=None):
+    def __init__(self, name, description, owner, collaborators=None, energy_type=None, region=None, funding_goal=0, current_funding=0, category=None, status=None, technical_details=None, financial_breakdown=None, partners=None, maintenance_issues=None):
         self.id = str(uuid.uuid4())
         self.name = name
         self.description = description
@@ -16,6 +16,7 @@ class Project:
         self.technical_details = technical_details or {}
         self.financial_breakdown = financial_breakdown or {}
         self.partners = partners or []
+        self.maintenance_issues = maintenance_issues if maintenance_issues is not None else []
 
     def to_dict(self):
         return {
@@ -32,5 +33,6 @@ class Project:
             "status": self.status,
             "technical_details": self.technical_details,
             "financial_breakdown": self.financial_breakdown,
-            "partners": self.partners
+            "partners": self.partners,
+            "maintenance_issues": self.maintenance_issues
         }

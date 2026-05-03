@@ -49,6 +49,9 @@ def load_projects():
         if "partners" not in project:
             project["partners"] = []
             updated = True
+        if "maintenance_issues" not in project:
+            project["maintenance_issues"] = []
+            updated = True
 
     if updated:
         save_projects(projects_data)
