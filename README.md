@@ -1,10 +1,10 @@
-# procollab
+# Energies Marketplace
 
 A project collaboration platform for high-impact initiatives in global energies, water resources, education, healthcare accessibility, and startup assistance.
 
 ## Overview
 
-**procollab** is designed to streamline the management and collaboration of high-impact projects. The platform focuses on several key areas:
+**Energies Marketplace** is designed to streamline the management and collaboration of high-impact projects. The platform focuses on several key areas:
 - **Energies:** Biofuels, biomass, solar, wind, and other renewable energy sources.
 - **Water Resources:** Sustainable water management and accessibility projects.
 - **Education:** Initiatives focused on improving educational outreach and quality.
@@ -35,7 +35,7 @@ The platform is organized into domain-specific modules to handle various aspects
 1. Clone the repository:
    ```bash
    git clone <repository-url>
-   cd procollab
+   cd energies-marketplace
    ```
 
 2. Install dependencies:
@@ -69,4 +69,4 @@ python3 -m pytest tests/
 
 ## Contributing
 
-We welcome contributions from everyone. Please ensure that all branding remains lowercase (**procollab**) in documentation and UI.
+We welcome contributions from everyone. Please ensure that all branding remains consistent as **Energies Marketplace** in documentation and UI.
