@@ -13,7 +13,8 @@
         "status": "Planning",
         "technical_details": {},
         "financial_breakdown": {},
-        "partners": []
+        "partners": [],
+        "maintenance_issues": []
     },
     {
         "id": "74a1a068-0c53-4c63-85f8-5fca6cc31070",
@@ -31,7 +32,8 @@
         "status": "Planning",
         "technical_details": {},
         "financial_breakdown": {},
-        "partners": []
+        "partners": [],
+        "maintenance_issues": []
     },
     {
         "id": "83fb3c18-f3ec-4fe4-ac85-b34a8d526079",
@@ -47,7 +49,27 @@
         "status": "Planning",
         "technical_details": {},
         "financial_breakdown": {},
-        "partners": []
+        "partners": [],
+        "maintenance_issues": [
+            {
+                "id": "ca881ef4-09c5-4afd-b6f4-bf2c367d8687",
+                "title": "Broken Inverter",
+                "description": "The main inverter in sector B is offline.",
+                "status": "Open",
+                "priority": "High",
+                "reported_at": "2026-05-03T09:33:54.522838",
+                "reported_by": "System"
+            },
+            {
+                "id": "5fe96d69-2c28-41f3-9ba0-857a1295776e",
+                "title": "Broken Inverter",
+                "description": "The main inverter in sector B is offline.",
+                "status": "Open",
+                "priority": "High",
+                "reported_at": "2026-05-03T09:36:10.817094",
+                "reported_by": "System"
+            }
+        ]
     },
     {
         "id": "54219dcc-6304-4131-b3e7-1757a7121c72",
@@ -63,6 +85,7 @@
         "status": "Planning",
         "technical_details": {},
         "financial_breakdown": {},
-        "partners": []
+        "partners": [],
+        "maintenance_issues": []
     }
 ]

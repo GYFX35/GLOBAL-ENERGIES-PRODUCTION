@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>procollab | Professional Project Hub</title>
+    <title>procollab | Global Energies Production ITaaS</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -32,16 +32,13 @@
                 <i class="fas fa-bolt w-5 mr-3"></i> Energies
             </a>
             <a href="#" onclick="filterCategory('Water')" class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg text-slate-600 hover:bg-slate-50 transition-colors">
-                <i class="fas fa-tint w-5 mr-3"></i> Water
+                <i class="fas fa-tint w-5 mr-3"></i> Water Resources
             </a>
-            <a href="#" onclick="filterCategory('Education')" class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg text-slate-600 hover:bg-slate-50 transition-colors">
-                <i class="fas fa-graduation-cap w-5 mr-3"></i> Education
-            </a>
-            <a href="#" onclick="filterCategory('Health Accessibility')" class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg text-slate-600 hover:bg-slate-50 transition-colors">
-                <i class="fas fa-heartbeat w-5 mr-3"></i> Healthcare
+            <a href="#" onclick="filterCategory('Maintenance')" class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg text-slate-600 hover:bg-slate-50 transition-colors">
+                <i class="fas fa-tools w-5 mr-3"></i> Maintenance
             </a>
             <a href="#" onclick="filterCategory('Startup Assistance')" class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg text-slate-600 hover:bg-slate-50 transition-colors">
-                <i class="fas fa-rocket w-5 mr-3"></i> Startup Support
+                <i class="fas fa-rocket w-5 mr-3"></i> Startup IT Support
             </a>
 
             <div class="pt-6">
@@ -89,8 +86,8 @@
         <div id="dashboard-view" class="p-8 overflow-y-auto">
             <div class="mb-8 flex justify-between items-end">
                 <div>
-                    <h2 id="view-title" class="text-2xl font-bold text-slate-800">Global Dashboard</h2>
-                    <p class="text-slate-500 text-sm mt-1">Manage and monitor high-impact initiatives across the globe.</p>
+                    <h2 id="view-title" class="text-2xl font-bold text-slate-800">ITaaS Global Dashboard</h2>
+                    <p class="text-slate-500 text-sm mt-1">Manage and monitor global energy production and maintenance.</p>
                 </div>
                 <div class="flex gap-2">
                     <button class="px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-600 flex items-center hover:bg-slate-50 transition-colors">
@@ -140,11 +137,11 @@
                 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
                     <div class="flex justify-between items-start">
                         <div>
-                            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Partners</p>
-                            <h3 id="stat-partners" class="text-2xl font-bold text-slate-800 mt-1">0</h3>
+                            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Active Issues</p>
+                            <h3 id="stat-issues" class="text-2xl font-bold text-slate-800 mt-1">0</h3>
                         </div>
-                        <div class="p-2 bg-purple-50 rounded-lg text-purple-600">
-                            <i class="fas fa-handshake text-sm"></i>
+                        <div class="p-2 bg-amber-50 rounded-lg text-amber-600">
+                            <i class="fas fa-exclamation-triangle text-sm"></i>
                         </div>
                     </div>
                 </div>
@@ -195,6 +192,7 @@
                 <div class="flex gap-8 mt-8">
                     <button onclick="switchTab('overview')" class="tab-btn active pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">OVERVIEW</button>
                     <button onclick="switchTab('technical')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">TECHNICAL TOOLS</button>
+                    <button onclick="switchTab('maintenance')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">MAINTENANCE</button>
                     <button onclick="switchTab('financial')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">FINANCIAL ANALYSIS</button>
                     <button onclick="switchTab('collaboration')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">COLLABORATION & PARTNERS</button>
                 </div>
@@ -298,13 +296,16 @@
                         </div>
                         <div class="bg-slate-900 p-6 rounded-2xl shadow-xl text-white">
                             <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
-                                <i class="fas fa-microchip text-indigo-400"></i> procollab AI Simulation
+                                <i class="fas fa-microchip text-indigo-400"></i> ITaaS Energy Simulation
                             </h3>
                             <div class="aspect-video bg-slate-800 rounded-xl border border-slate-700 flex flex-col items-center justify-center p-6 text-center">
                                 <i class="fas fa-wave-square text-4xl text-indigo-500 mb-4"></i>
-                                <p class="text-sm font-medium">Predictive Energy Model</p>
-                                <p class="text-[10px] text-slate-400 mt-2">Run simulations to estimate project output based on regional data and environmental factors.</p>
-                                <button class="mt-6 bg-indigo-600 px-4 py-2 rounded-lg text-xs font-bold hover:bg-indigo-700 transition-all">RUN SIMULATION</button>
+                                <p class="text-sm font-medium">Predictive Energy Model & Maintenance ROI</p>
+                                <p class="text-[10px] text-slate-400 mt-2">Run simulations to estimate project output and calculate the ROI of preventive maintenance based on real-time data.</p>
+                                <div class="flex gap-4 mt-6">
+                                    <button class="bg-indigo-600 px-4 py-2 rounded-lg text-xs font-bold hover:bg-indigo-700 transition-all">RUN OUTPUT SIM</button>
+                                    <button class="bg-amber-600 px-4 py-2 rounded-lg text-xs font-bold hover:bg-amber-700 transition-all">RUN MAINTENANCE ROI</button>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -365,6 +366,74 @@
                     </div>
                 </div>
 
+                <!-- Maintenance Tab Content -->
+                <div id="tab-maintenance" class="tab-content hidden space-y-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <div class="lg:col-span-2 bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                            <h3 class="text-lg font-bold text-slate-800 mb-6 flex justify-between items-center">
+                                Maintenance Issues
+                                <span id="issue-count-badge" class="text-xs bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full">0 active</span>
+                            </h3>
+                            <div id="maintenance-issues-list" class="space-y-4 mb-8">
+                                <!-- Issues here -->
+                            </div>
+
+                            <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+                                <h4 class="text-sm font-bold text-slate-800 mb-4">Report New Issue</h4>
+                                <div class="space-y-4">
+                                    <input type="text" id="issue-title-input" placeholder="Issue title..." class="w-full px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500">
+                                    <textarea id="issue-desc-input" placeholder="Detailed description..." rows="3" class="w-full px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                                    <div class="flex gap-4">
+                                        <select id="issue-priority-input" class="flex-1 px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500">
+                                            <option value="Low">Low Priority</option>
+                                            <option value="Medium" selected>Medium Priority</option>
+                                            <option value="High">High Priority</option>
+                                            <option value="Critical">Critical</option>
+                                        </select>
+                                        <button onclick="reportIssue()" class="bg-indigo-600 text-white px-6 py-2 rounded-lg text-sm font-bold hover:bg-indigo-700 transition-all">REPORT ISSUE</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-6">
+                            <div class="bg-amber-600 p-6 rounded-2xl shadow-lg text-white">
+                                <h3 class="text-sm font-bold mb-4 flex items-center gap-2">
+                                    <i class="fas fa-tools"></i> Maintenance ITaaS
+                                </h3>
+                                <p class="text-xs text-amber-100 leading-relaxed mb-4">Our automated ITaaS system tracks production downtime and schedules preventive maintenance.</p>
+                                <div class="space-y-2">
+                                    <div class="flex justify-between text-[10px] font-bold">
+                                        <span>SYSTEM UPTIME</span>
+                                        <span>99.8%</span>
+                                    </div>
+                                    <div class="w-full bg-amber-800/50 h-1.5 rounded-full overflow-hidden">
+                                        <div class="bg-white h-full" style="width: 99.8%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-800 mb-4">Preventive Actions</h4>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-3 text-xs text-slate-600">
+                                        <i class="fas fa-check-circle text-emerald-500 mt-0.5"></i>
+                                        <span>Weekly sensor calibration</span>
+                                    </li>
+                                    <li class="flex items-start gap-3 text-xs text-slate-600">
+                                        <i class="fas fa-check-circle text-emerald-500 mt-0.5"></i>
+                                        <span>Monthly infrastructure integrity check</span>
+                                    </li>
+                                    <li class="flex items-start gap-3 text-xs text-slate-600">
+                                        <i class="fas fa-clock text-amber-500 mt-0.5"></i>
+                                        <span>Quarterly IT system audit (Due in 12 days)</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Collaboration Tab Content -->
                 <div id="tab-collaboration" class="tab-content hidden space-y-8">
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -418,8 +487,7 @@
                         <select id="p-category" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
                             <option value="Energies">Energies</option>
                             <option value="Water">Water Resources</option>
-                            <option value="Education">Education</option>
-                            <option value="Health Accessibility">Healthcare</option>
+                            <option value="Maintenance">Maintenance</option>
                             <option value="Startup Assistance">Startup Support</option>
                         </select>
                     </div>
@@ -469,8 +537,7 @@
         const icons = {
             'Energies': 'fa-bolt',
             'Water': 'fa-tint',
-            'Education': 'fa-graduation-cap',
-            'Health Accessibility': 'fa-heartbeat',
+            'Maintenance': 'fa-tools',
             'Startup Assistance': 'fa-rocket',
             'General': 'fa-cube'
         };
@@ -478,8 +545,7 @@
         const colors = {
             'Energies': 'bg-emerald-50 text-emerald-600',
             'Water': 'bg-blue-50 text-blue-600',
-            'Education': 'bg-indigo-50 text-indigo-600',
-            'Health Accessibility': 'bg-red-50 text-red-600',
+            'Maintenance': 'bg-amber-50 text-amber-600',
             'Startup Assistance': 'bg-purple-50 text-purple-600',
             'General': 'bg-slate-50 text-slate-600'
         };
@@ -503,12 +569,12 @@
         function updateStats() {
             const totalFunding = allProjects.reduce((sum, p) => sum + (p.current_funding || 0), 0);
             const totalCollaborators = allProjects.reduce((sum, p) => sum + (p.collaborators ? p.collaborators.length : 0), 0);
-            const totalPartners = allProjects.reduce((sum, p) => sum + (p.partners ? p.partners.length : 0), 0);
+            const totalIssues = allProjects.reduce((sum, p) => sum + (p.maintenance_issues ? p.maintenance_issues.filter(i => i.status === 'Open').length : 0), 0);
 
             document.getElementById('stat-funding').textContent = `$${totalFunding.toLocaleString()}`;
             document.getElementById('stat-projects').textContent = allProjects.length;
             document.getElementById('stat-collaborators').textContent = totalCollaborators;
-            document.getElementById('stat-partners').textContent = totalPartners;
+            document.getElementById('stat-issues').textContent = totalIssues;
         }
 
         function renderProjects() {
@@ -569,7 +635,7 @@
             }
         }
 
-        async function viewProject(id) {
+        async function viewProject(id, tab = 'overview') {
             try {
                 const response = await fetch(`/projects/${id}`);
                 const p = await response.json();
@@ -595,10 +661,11 @@
                 document.getElementById('tech-summary-input').value = p.technical_details?.summary || '';
 
                 renderCollaborators(p.collaborators);
+                renderMaintenanceIssues(p.maintenance_issues || []);
 
                 document.getElementById('dashboard-view').classList.add('hidden');
                 document.getElementById('project-detail-view').classList.remove('hidden');
-                switchTab('overview');
+                switchTab(tab);
             } catch (err) {
                 console.error("Error viewing project", err);
             }
@@ -624,6 +691,38 @@
             `).join('');
         }
 
+        function renderMaintenanceIssues(list) {
+            const container = document.getElementById('maintenance-issues-list');
+            const activeCount = list.filter(i => i.status === 'Open').length;
+            document.getElementById('issue-count-badge').textContent = `${activeCount} active`;
+
+            if (!list || list.length === 0) {
+                container.innerHTML = '<p class="text-sm text-slate-400 italic">No maintenance issues reported.</p>';
+                return;
+            }
+
+            container.innerHTML = list.map(i => `
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="font-bold text-slate-800 text-sm">${i.title}</h4>
+                        <span class="px-2 py-0.5 ${i.status === 'Open' ? 'bg-amber-100 text-amber-700' : 'bg-emerald-100 text-emerald-700'} text-[10px] font-bold uppercase rounded">
+                            ${i.status}
+                        </span>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-3">${i.description || 'No description provided.'}</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex gap-4">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase">Priority: <span class="${i.priority === 'High' || i.priority === 'Critical' ? 'text-red-500' : 'text-amber-500'}">${i.priority}</span></span>
+                            <span class="text-[10px] font-bold text-slate-400 uppercase">Reported: ${new Date(i.reported_at).toLocaleDateString()}</span>
+                        </div>
+                        ${i.status === 'Open' ? `
+                            <button onclick="resolveIssue('${i.id}')" class="text-[10px] font-bold text-indigo-600 hover:text-indigo-800 uppercase">Resolve Issue</button>
+                        ` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+
         async function addCollaborator() {
             const input = document.getElementById('add-collab-input');
             const collaborator = input.value.trim();
@@ -638,7 +737,7 @@
 
                 if (response.ok) {
                     input.value = '';
-                    viewProject(currentProjectId);
+                    viewProject(currentProjectId, 'collaboration');
                     fetchProjects();
                 }
             } catch (err) {
@@ -660,11 +759,53 @@
 
                 if (response.ok) {
                     input.value = '';
-                    viewProject(currentProjectId);
+                    viewProject(currentProjectId, 'overview');
                     fetchProjects();
                 }
             } catch (err) {
                 console.error("Error contributing funding", err);
+            }
+        }
+
+        async function reportIssue() {
+            const title = document.getElementById('issue-title-input').value.trim();
+            const description = document.getElementById('issue-desc-input').value.trim();
+            const priority = document.getElementById('issue-priority-input').value;
+
+            if (!title) return;
+
+            try {
+                const response = await fetch(`/projects/${currentProjectId}/maintenance`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ title, description, priority })
+                });
+
+                if (response.ok) {
+                    document.getElementById('issue-title-input').value = '';
+                    document.getElementById('issue-desc-input').value = '';
+                    viewProject(currentProjectId, 'maintenance');
+                    fetchProjects();
+                }
+            } catch (err) {
+                console.error("Error reporting issue", err);
+            }
+        }
+
+        async function resolveIssue(issueId) {
+            try {
+                const response = await fetch(`/projects/${currentProjectId}/maintenance/${issueId}`, {
+                    method: 'PATCH',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ status: 'Resolved' })
+                });
+
+                if (response.ok) {
+                    viewProject(currentProjectId, 'maintenance');
+                    fetchProjects();
+                }
+            } catch (err) {
+                console.error("Error resolving issue", err);
             }
         }
 
