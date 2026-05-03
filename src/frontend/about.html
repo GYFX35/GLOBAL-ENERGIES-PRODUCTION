@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | procollab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between px-8 py-6 max-w-7xl mx-auto bg-white border-b border-slate-100 rounded-b-3xl shadow-sm">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+                <i class="fas fa-cubes text-white text-sm"></i>
+            </div>
+            <span class="text-xl font-bold tracking-tight text-slate-800">procollab</span>
+        </div>
+        <div class="hidden md:flex items-center gap-8">
+            <a href="/" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Home</a>
+            <a href="/about" class="text-sm font-semibold text-slate-900">About</a>
+            <a href="/dashboard" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Explore</a>
+            <a href="/contact" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <a href="/login" class="text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors">Login</a>
+            <a href="/dashboard" class="bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-indigo-200 hover:bg-indigo-700 transition-all">GET STARTED</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-8 py-20">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-8">Our Mission</h1>
+        <p class="text-xl text-slate-500 leading-relaxed mb-12">
+            procollab was founded on the principle that the world's most pressing challenges require professional-grade collaboration tools. We aim to bridge the gap between visionary ideas and impactful execution in sustainable development.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4">Empowering Innovators</h2>
+                <p class="text-slate-600 leading-relaxed">
+                    We provide startups and researchers with the technical simulation and financial modeling tools necessary to validate their projects and attract the right partners.
+                </p>
+            </div>
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4">Driving Sustainability</h2>
+                <p class="text-slate-600 leading-relaxed">
+                    By focusing on energies, water, education, and healthcare, we ensure our platform is used for initiatives that have a tangible, positive impact on human lives and the environment.
+                </p>
+            </div>
+        </div>
+
+        <section class="bg-white p-12 rounded-[40px] shadow-sm border border-slate-100">
+            <h2 class="text-3xl font-bold text-slate-900 mb-6">Our Values</h2>
+            <div class="space-y-6">
+                <div class="flex gap-4">
+                    <div class="mt-1 text-indigo-600"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 class="font-bold text-slate-800">Professionalism</h3>
+                        <p class="text-slate-500 text-sm">We maintain high standards for data accuracy and collaboration ethics.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="mt-1 text-indigo-600"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 class="font-bold text-slate-800">Transparency</h3>
+                        <p class="text-slate-500 text-sm">We facilitate clear communication between project owners, collaborators, and investors.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="mt-1 text-indigo-600"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 class="font-bold text-slate-800">Impact-First</h3>
+                        <p class="text-slate-500 text-sm">Our platform's features are designed to maximize the real-world effectiveness of every initiative.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-100 py-12">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="w-6 h-6 bg-indigo-600 rounded flex items-center justify-center">
+                    <i class="fas fa-cubes text-white text-[10px]"></i>
+                </div>
+                <span class="font-bold tracking-tight text-slate-800">procollab</span>
+            </div>
+            <p class="text-sm text-slate-400">&copy; 2024 procollab platform. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

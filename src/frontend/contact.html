@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | procollab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between px-8 py-6 max-w-7xl mx-auto w-full bg-white border-b border-slate-100 rounded-b-3xl shadow-sm">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+                <i class="fas fa-cubes text-white text-sm"></i>
+            </div>
+            <span class="text-xl font-bold tracking-tight text-slate-800">procollab</span>
+        </div>
+        <div class="hidden md:flex items-center gap-8">
+            <a href="/" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Home</a>
+            <a href="/about" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">About</a>
+            <a href="/dashboard" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Explore</a>
+            <a href="/contact" class="text-sm font-semibold text-slate-900">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <a href="/login" class="text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors">Login</a>
+            <a href="/dashboard" class="bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-indigo-200 hover:bg-indigo-700 transition-all">GET STARTED</a>
+        </div>
+    </nav>
+
+    <main class="flex-1 max-w-4xl mx-auto px-8 py-20 w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div>
+                <h1 class="text-4xl font-extrabold text-slate-900 mb-6">Get in touch</h1>
+                <p class="text-lg text-slate-500 leading-relaxed mb-10">
+                    Have questions about our platform or want to discuss a potential partnership? Reach out to our team.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex gap-4 items-center">
+                        <div class="w-10 h-10 bg-white shadow-sm border border-slate-100 rounded-xl flex items-center justify-center text-indigo-600">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-400 uppercase">Email Us</p>
+                            <p class="text-sm font-semibold text-slate-700">contact@procollab.io</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <div class="w-10 h-10 bg-white shadow-sm border border-slate-100 rounded-xl flex items-center justify-center text-indigo-600">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-400 uppercase">Our Headquarters</p>
+                            <p class="text-sm font-semibold text-slate-700">Tech Hub, Silicon Valley, CA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100">
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Full Name</label>
+                        <input type="text" placeholder="John Doe" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Email Address</label>
+                        <input type="email" placeholder="john@company.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Message</label>
+                        <textarea rows="4" placeholder="How can we help you?" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-slate-900 text-white py-4 rounded-xl font-bold shadow-lg hover:bg-black transition-all">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-100 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-8 flex justify-center">
+            <p class="text-sm text-slate-400">&copy; 2024 procollab platform. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

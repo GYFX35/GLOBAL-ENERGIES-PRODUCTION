@@ -91,5 +91,21 @@ def fund_project(project_id):
 def serve_index():
     return send_from_directory(app.static_folder, 'index.html')
 
+@app.route('/dashboard')
+def serve_dashboard():
+    return send_from_directory(app.static_folder, 'dashboard.html')
+
+@app.route('/about')
+def serve_about():
+    return send_from_directory(app.static_folder, 'about.html')
+
+@app.route('/contact')
+def serve_contact():
+    return send_from_directory(app.static_folder, 'contact.html')
+
+@app.route('/login')
+def serve_login():
+    return send_from_directory(app.static_folder, 'login.html')
+
 if __name__ == "__main__":
     app.run(debug=True)
