@@ -3,25 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>procollab | Professional Project Hub</title>
+    <title>Energies Marketplace | Global Energy Solutions</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
         body { font-family: 'Inter', sans-serif; }
-        .sidebar-item.active { background-color: #f1f5f9; color: #0f172a; border-right: 4px solid #4f46e5; }
-        .tab-btn.active { border-bottom: 2px solid #4f46e5; color: #4f46e5; }
+        .sidebar-item.active { background-color: #f8fafc; color: #0f172a; border-right: 4px solid #0891b2; }
+        .tab-btn.active { border-bottom: 2px solid #0891b2; color: #0891b2; }
         .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(8px); }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .accent-gradient { background: linear-gradient(135deg, #0891b2 0%, #0d9488 100%); }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-900 min-h-screen flex">
     <!-- Sidebar -->
     <aside class="w-64 bg-white border-r border-slate-200 hidden md:flex flex-col sticky top-0 h-screen">
         <div class="p-6 border-b border-slate-100 flex items-center gap-3">
-            <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
-                <i class="fas fa-cubes text-white text-sm"></i>
+            <div class="w-8 h-8 accent-gradient rounded-lg flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                <i class="fas fa-leaf text-white text-sm"></i>
             </div>
-            <h1 class="text-xl font-bold tracking-tight text-slate-800">procollab</h1>
+            <h1 class="text-xl font-bold tracking-tight text-slate-900">Energies Marketplace</h1>
         </div>
         <nav class="flex-1 overflow-y-auto p-4 space-y-1">
             <p class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider px-3 mb-2">Main Menu</p>
@@ -52,10 +54,10 @@
             </div>
         </nav>
         <div class="p-4 border-t border-slate-100">
-            <div class="bg-indigo-50 rounded-xl p-4">
-                <p class="text-xs font-semibold text-indigo-700">Premium Support</p>
-                <p class="text-[10px] text-indigo-600 mt-1">Get technical assistance for your startup.</p>
-                <button class="mt-3 w-full bg-indigo-600 text-white text-[10px] py-2 rounded-lg font-bold">UPGRADE</button>
+            <div class="bg-slate-900 rounded-xl p-4 shadow-xl">
+                <p class="text-xs font-semibold text-cyan-400">Enterprise Access</p>
+                <p class="text-[10px] text-slate-400 mt-1">Unlock advanced energy analytics and reporting.</p>
+                <button class="mt-3 w-full accent-gradient text-white text-[10px] py-2 rounded-lg font-bold hover:opacity-90 transition-opacity">UPGRADE NOW</button>
             </div>
         </div>
     </aside>
@@ -69,7 +71,7 @@
                     <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400">
                         <i class="fas fa-search text-xs"></i>
                     </span>
-                    <input type="text" placeholder="Search projects, partners or resources..." class="bg-slate-50 border-none rounded-full py-2 pl-10 pr-4 text-sm w-full focus:ring-2 focus:ring-indigo-500 transition-all">
+                    <input type="text" placeholder="Search projects, partners or resources..." class="bg-slate-50 border-none rounded-full py-2 pl-10 pr-4 text-sm w-full focus:ring-2 focus:ring-cyan-500 transition-all">
                 </div>
             </div>
             <div class="flex items-center gap-4">
@@ -77,9 +79,9 @@
                     <i class="fas fa-bell"></i>
                 </button>
                 <div class="h-8 w-8 rounded-full bg-slate-200 overflow-hidden border border-slate-300">
-                    <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User">
+                    <img src="https://ui-avatars.com/api/?name=User&background=0891b2&color=fff" alt="User">
                 </div>
-                <button onclick="showCreateModal()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-bold shadow-md hover:bg-indigo-700 transition-all">
+                <button onclick="showCreateModal()" class="accent-gradient text-white px-4 py-2 rounded-lg text-sm font-bold shadow-lg shadow-cyan-500/20 hover:opacity-90 transition-all">
                     <i class="fas fa-plus mr-2 text-xs"></i> NEW PROJECT
                 </button>
             </div>
@@ -104,46 +106,46 @@
 
             <!-- Stats Grid -->
             <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 border-b-4 border-b-cyan-500">
                     <div class="flex justify-between items-start">
                         <div>
                             <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Funding</p>
-                            <h3 id="stat-funding" class="text-2xl font-bold text-slate-800 mt-1">$0</h3>
+                        <h3 id="stat-funding" class="text-2xl font-bold text-slate-900 mt-1">$0</h3>
                         </div>
-                        <div class="p-2 bg-emerald-50 rounded-lg text-emerald-600">
+                    <div class="p-2 bg-cyan-50 rounded-lg text-cyan-600">
                             <i class="fas fa-wallet text-sm"></i>
                         </div>
                     </div>
                 </div>
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 border-b-4 border-b-slate-800">
                     <div class="flex justify-between items-start">
                         <div>
                             <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Active Projects</p>
-                            <h3 id="stat-projects" class="text-2xl font-bold text-slate-800 mt-1">0</h3>
+                        <h3 id="stat-projects" class="text-2xl font-bold text-slate-900 mt-1">0</h3>
                         </div>
-                        <div class="p-2 bg-indigo-50 rounded-lg text-indigo-600">
+                    <div class="p-2 bg-slate-50 rounded-lg text-slate-600">
                             <i class="fas fa-project-diagram text-sm"></i>
                         </div>
                     </div>
                 </div>
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 border-b-4 border-b-teal-500">
                     <div class="flex justify-between items-start">
                         <div>
                             <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Collaborators</p>
-                            <h3 id="stat-collaborators" class="text-2xl font-bold text-slate-800 mt-1">0</h3>
+                        <h3 id="stat-collaborators" class="text-2xl font-bold text-slate-900 mt-1">0</h3>
                         </div>
-                        <div class="p-2 bg-orange-50 rounded-lg text-orange-600">
+                    <div class="p-2 bg-teal-50 rounded-lg text-teal-600">
                             <i class="fas fa-users text-sm"></i>
                         </div>
                     </div>
                 </div>
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 border-b-4 border-b-blue-500">
                     <div class="flex justify-between items-start">
                         <div>
                             <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Partners</p>
-                            <h3 id="stat-partners" class="text-2xl font-bold text-slate-800 mt-1">0</h3>
+                        <h3 id="stat-partners" class="text-2xl font-bold text-slate-900 mt-1">0</h3>
                         </div>
-                        <div class="p-2 bg-purple-50 rounded-lg text-purple-600">
+                    <div class="p-2 bg-blue-50 rounded-lg text-blue-600">
                             <i class="fas fa-handshake text-sm"></i>
                         </div>
                     </div>
@@ -161,21 +163,21 @@
                 </div>
                 <h3 class="text-lg font-bold text-slate-800">No projects found</h3>
                 <p class="text-slate-500 max-w-xs mt-1">Try adjusting your filters or create a new project to get started.</p>
-                <button onclick="showCreateModal()" class="mt-6 text-indigo-600 font-bold hover:text-indigo-700">Create New Project <i class="fas fa-arrow-right ml-1"></i></button>
+                <button onclick="showCreateModal()" class="mt-6 text-cyan-600 font-bold hover:text-cyan-700">Create New Project <i class="fas fa-arrow-right ml-1"></i></button>
             </div>
         </div>
 
         <!-- Project Detail View -->
         <div id="project-detail-view" class="hidden flex-1 flex flex-col overflow-hidden">
             <div class="p-8 border-b border-slate-200 bg-white">
-                <button onclick="showDashboard()" class="text-slate-500 hover:text-indigo-600 flex items-center text-sm font-semibold mb-4 transition-colors">
+                <button onclick="showDashboard()" class="text-slate-500 hover:text-cyan-600 flex items-center text-sm font-semibold mb-4 transition-colors">
                     <i class="fas fa-arrow-left mr-2 text-xs"></i> BACK TO DASHBOARD
                 </button>
                 <div class="flex justify-between items-start">
                     <div>
                         <div class="flex items-center gap-3 mb-2">
-                            <span id="detail-category-badge" class="px-2 py-0.5 bg-indigo-50 text-indigo-700 text-[10px] font-bold uppercase rounded">Energies</span>
-                            <span id="detail-status-badge" class="px-2 py-0.5 bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase rounded">Active</span>
+                            <span id="detail-category-badge" class="px-2 py-0.5 bg-cyan-50 text-cyan-700 text-[10px] font-bold uppercase rounded tracking-wider">Energies</span>
+                            <span id="detail-status-badge" class="px-2 py-0.5 bg-teal-50 text-teal-700 text-[10px] font-bold uppercase rounded tracking-wider">Active</span>
                         </div>
                         <h2 id="detail-title" class="text-3xl font-bold text-slate-900 leading-tight">Project Name</h2>
                         <div class="flex items-center gap-4 mt-3 text-sm text-slate-500">
@@ -187,16 +189,16 @@
                     <div class="flex gap-3">
                         <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors"><i class="fas fa-share-alt text-slate-500"></i></button>
                         <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors text-red-500"><i class="fas fa-trash-alt"></i></button>
-                        <button class="bg-indigo-600 text-white px-6 py-2 rounded-lg text-sm font-bold shadow-lg hover:bg-indigo-700 transition-all">EDIT PROJECT</button>
+                        <button class="accent-gradient text-white px-6 py-2 rounded-lg text-sm font-bold shadow-lg shadow-cyan-500/20 hover:opacity-90 transition-all">EDIT PROJECT</button>
                     </div>
                 </div>
 
                 <!-- Tabs -->
                 <div class="flex gap-8 mt-8">
-                    <button onclick="switchTab('overview')" class="tab-btn active pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">OVERVIEW</button>
-                    <button onclick="switchTab('technical')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">TECHNICAL TOOLS</button>
-                    <button onclick="switchTab('financial')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">FINANCIAL ANALYSIS</button>
-                    <button onclick="switchTab('collaboration')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all relative">COLLABORATION & PARTNERS</button>
+                    <button onclick="switchTab('overview')" class="tab-btn active pb-3 text-sm font-bold text-slate-500 hover:text-cyan-600 transition-all relative uppercase tracking-wider">Overview</button>
+                    <button onclick="switchTab('technical')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-cyan-600 transition-all relative uppercase tracking-wider">Technical Tools</button>
+                    <button onclick="switchTab('financial')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-cyan-600 transition-all relative uppercase tracking-wider">Financial Analysis</button>
+                    <button onclick="switchTab('collaboration')" class="tab-btn pb-3 text-sm font-bold text-slate-500 hover:text-cyan-600 transition-all relative uppercase tracking-wider">Collaboration & Partners</button>
                 </div>
             </div>
 
@@ -225,7 +227,7 @@
                                         </div>
                                     </div>
                                     <div class="bg-white p-4 rounded-xl border border-slate-100 flex items-center gap-4">
-                                        <div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600">
+                                        <div class="w-10 h-10 rounded-full bg-teal-50 flex items-center justify-center text-teal-600">
                                             <i class="fas fa-leaf"></i>
                                         </div>
                                         <div>
@@ -240,32 +242,32 @@
                         <div class="space-y-8">
                             <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
                                 <h3 class="text-sm font-bold text-slate-800 mb-4 flex items-center gap-2">
-                                    <i class="fas fa-money-bill-wave text-emerald-500"></i> Funding Status
+                                    <i class="fas fa-money-bill-wave text-cyan-500"></i> Funding Status
                                 </h3>
                                 <div class="flex justify-between items-end mb-2">
                                     <span id="detail-funding-raised" class="text-2xl font-bold text-slate-800">$0</span>
-                                    <span id="detail-funding-goal" class="text-xs text-slate-400">Target: $0</span>
+                                    <span id="detail-funding-goal" class="text-xs text-slate-400 font-medium">Target: $0</span>
                                 </div>
                                 <div class="w-full bg-slate-100 rounded-full h-2.5 mb-2 overflow-hidden">
-                                    <div id="detail-funding-bar" class="bg-emerald-500 h-full rounded-full transition-all duration-1000" style="width: 0%"></div>
+                                    <div id="detail-funding-bar" class="accent-gradient h-full rounded-full transition-all duration-1000" style="width: 0%"></div>
                                 </div>
-                                <p id="detail-funding-percent" class="text-[10px] font-bold text-emerald-600 text-right">0% RAISED</p>
+                                <p id="detail-funding-percent" class="text-[10px] font-bold text-cyan-600 text-right uppercase tracking-wider">0% RAISED</p>
 
                                 <div class="mt-6 space-y-3">
                                     <div class="relative">
                                         <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400 text-xs">$</span>
-                                        <input type="number" id="fund-amount-input" placeholder="Amount" class="w-full pl-7 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                                        <input type="number" id="fund-amount-input" placeholder="Amount" class="w-full pl-7 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
                                     </div>
-                                    <button onclick="contributeFunding()" class="w-full bg-slate-900 text-white py-2 rounded-lg text-xs font-bold hover:bg-black transition-all">CONTRIBUTE</button>
+                                    <button onclick="contributeFunding()" class="w-full bg-slate-900 text-white py-2 rounded-lg text-xs font-bold hover:bg-black transition-all">CONTRIBUTE FUNDS</button>
                                 </div>
                             </div>
 
-                            <div class="bg-indigo-600 p-6 rounded-2xl shadow-lg text-white">
+                            <div class="gradient-bg p-6 rounded-2xl shadow-lg text-white">
                                 <h3 class="text-sm font-bold mb-4 flex items-center gap-2">
-                                    <i class="fas fa-lightbulb"></i> Startup Assistance
+                                    <i class="fas fa-lightbulb text-cyan-400"></i> Expert Consultation
                                 </h3>
-                                <p class="text-xs text-indigo-100 leading-relaxed mb-4">Request professional review for your project's technical and financial feasibility.</p>
-                                <button class="w-full bg-white text-indigo-600 py-2 rounded-lg text-xs font-bold hover:bg-indigo-50 transition-all">REQUEST ASSISTANCE</button>
+                                <p class="text-xs text-slate-300 leading-relaxed mb-4">Request professional review for your project's technical and financial feasibility from our industry experts.</p>
+                                <button class="w-full bg-white text-slate-900 py-2 rounded-lg text-xs font-bold hover:bg-slate-100 transition-all">REQUEST ASSISTANCE</button>
                             </div>
                         </div>
                     </div>
@@ -292,19 +294,19 @@
                             </div>
                             <div class="mt-8">
                                 <label class="block text-xs font-bold text-slate-400 uppercase mb-2">Technical Summary</label>
-                                <textarea id="tech-summary-input" rows="4" class="w-full p-4 bg-slate-50 border border-slate-100 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="Add technical details, architecture or blueprints..."></textarea>
-                                <button onclick="saveTechnicalDetails()" class="mt-3 bg-indigo-600 text-white px-4 py-2 rounded-lg text-xs font-bold">SAVE DETAILS</button>
+                                <textarea id="tech-summary-input" rows="4" class="w-full p-4 bg-slate-50 border border-slate-100 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none" placeholder="Add technical details, architecture or blueprints..."></textarea>
+                                <button onclick="saveTechnicalDetails()" class="mt-3 accent-gradient text-white px-4 py-2 rounded-lg text-xs font-bold hover:opacity-90 transition-all">SAVE SPECIFICATIONS</button>
                             </div>
                         </div>
                         <div class="bg-slate-900 p-6 rounded-2xl shadow-xl text-white">
                             <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
-                                <i class="fas fa-microchip text-indigo-400"></i> procollab AI Simulation
+                                <i class="fas fa-microchip text-cyan-400"></i> Marketplace AI Simulation
                             </h3>
-                            <div class="aspect-video bg-slate-800 rounded-xl border border-slate-700 flex flex-col items-center justify-center p-6 text-center">
-                                <i class="fas fa-wave-square text-4xl text-indigo-500 mb-4"></i>
+                            <div class="aspect-video bg-slate-800/50 rounded-xl border border-slate-700 flex flex-col items-center justify-center p-6 text-center">
+                                <i class="fas fa-wave-square text-4xl text-cyan-500 mb-4"></i>
                                 <p class="text-sm font-medium">Predictive Energy Model</p>
                                 <p class="text-[10px] text-slate-400 mt-2">Run simulations to estimate project output based on regional data and environmental factors.</p>
-                                <button class="mt-6 bg-indigo-600 px-4 py-2 rounded-lg text-xs font-bold hover:bg-indigo-700 transition-all">RUN SIMULATION</button>
+                                <button class="mt-6 accent-gradient px-4 py-2 rounded-lg text-xs font-bold hover:opacity-90 transition-all">RUN SIMULATION</button>
                             </div>
                         </div>
                     </div>
@@ -322,7 +324,7 @@
                                         <span class="text-slate-800">$450,000 (45%)</span>
                                     </div>
                                     <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-                                        <div class="bg-indigo-500 h-full w-[45%]"></div>
+                                        <div class="bg-cyan-500 h-full w-[45%]"></div>
                                     </div>
                                 </div>
                                 <div>
@@ -331,7 +333,7 @@
                                         <span class="text-slate-800">$250,000 (25%)</span>
                                     </div>
                                     <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-                                        <div class="bg-purple-500 h-full w-[25%]"></div>
+                                        <div class="bg-violet-500 h-full w-[25%]"></div>
                                     </div>
                                 </div>
                                 <div>
@@ -340,7 +342,7 @@
                                         <span class="text-slate-800">$200,000 (20%)</span>
                                     </div>
                                     <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-                                        <div class="bg-orange-500 h-full w-[20%]"></div>
+                                        <div class="bg-amber-500 h-full w-[20%]"></div>
                                     </div>
                                 </div>
                                 <div>
@@ -349,13 +351,13 @@
                                         <span class="text-slate-800">$100,000 (10%)</span>
                                     </div>
                                     <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-                                        <div class="bg-emerald-500 h-full w-[10%]"></div>
+                                        <div class="bg-teal-500 h-full w-[10%]"></div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                         <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex flex-col items-center justify-center text-center">
-                            <div class="w-16 h-16 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-600 mb-4">
+                            <div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center text-teal-600 mb-4">
                                 <i class="fas fa-file-invoice-dollar text-2xl"></i>
                             </div>
                             <h4 class="font-bold text-slate-800">Financial Toolset</h4>
@@ -377,8 +379,8 @@
                                 <!-- Collaborators here -->
                             </div>
                             <div class="flex gap-2">
-                                <input type="text" id="add-collab-input" placeholder="Enter name or email..." class="flex-1 px-4 py-2 bg-slate-50 border border-slate-100 rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500">
-                                <button onclick="addCollaborator()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-xs font-bold">ADD</button>
+                                <input type="text" id="add-collab-input" placeholder="Enter name or email..." class="flex-1 px-4 py-2 bg-slate-50 border border-slate-100 rounded-lg text-sm outline-none focus:ring-2 focus:ring-cyan-500">
+                                <button onclick="addCollaborator()" class="bg-cyan-600 text-white px-4 py-2 rounded-lg text-xs font-bold">ADD</button>
                             </div>
                         </div>
 
@@ -387,10 +389,10 @@
                             <div id="detail-partners-list" class="space-y-4 mb-8">
                                 <p class="text-sm text-slate-400 italic">No partners established yet.</p>
                             </div>
-                            <div class="p-4 bg-indigo-50 rounded-xl border border-indigo-100">
-                                <p class="text-xs font-bold text-indigo-700">Connect with Partners</p>
-                                <p class="text-[10px] text-indigo-600 mt-1">Our platform matches your project with interested investors and corporate partners based on your category and region.</p>
-                                <button class="mt-4 bg-indigo-600 text-white px-4 py-2 rounded-lg text-[10px] font-bold">MATCHMAKING</button>
+                            <div class="p-4 bg-cyan-50 rounded-xl border border-cyan-100">
+                                <p class="text-xs font-bold text-cyan-700">Connect with Partners</p>
+                                <p class="text-[10px] text-cyan-600 mt-1">Our platform matches your project with interested investors and corporate partners based on your category and region.</p>
+                                <button class="mt-4 bg-cyan-600 text-white px-4 py-2 rounded-lg text-[10px] font-bold">MATCHMAKING</button>
                             </div>
                         </div>
                     </div>
@@ -400,22 +402,22 @@
     </main>
 
     <!-- Create Modal -->
-    <div id="create-modal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div id="create-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
         <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl overflow-hidden animate-in fade-in zoom-in duration-300">
-            <div class="bg-slate-900 p-6 flex justify-between items-center text-white">
-                <h3 class="text-xl font-bold">New Initiative</h3>
-                <button onclick="hideCreateModal()" class="text-slate-400 hover:text-white"><i class="fas fa-times"></i></button>
+            <div class="gradient-bg p-6 flex justify-between items-center text-white">
+                <h3 class="text-xl font-bold">New Energy Initiative</h3>
+                <button onclick="hideCreateModal()" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-times"></i></button>
             </div>
             <form id="create-project-form" class="p-8 space-y-6">
                 <div>
                     <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Project Identity</label>
-                    <input type="text" id="p-name" placeholder="Name of your project" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none" required>
+                    <input type="text" id="p-name" placeholder="Name of your project" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none" required>
                 </div>
 
                 <div class="grid grid-cols-2 gap-4">
                     <div>
                         <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Category</label>
-                        <select id="p-category" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                        <select id="p-category" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
                             <option value="Energies">Energies</option>
                             <option value="Water">Water Resources</option>
                             <option value="Education">Education</option>
@@ -425,7 +427,7 @@
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Region</label>
-                        <select id="p-region" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                        <select id="p-region" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
                             <option value="Global">Global</option>
                             <option value="Africa">Africa</option>
                             <option value="Asia">Asia</option>
@@ -440,22 +442,22 @@
                 <div class="grid grid-cols-2 gap-4">
                     <div>
                         <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Funding Goal ($)</label>
-                        <input type="number" id="p-goal" placeholder="e.g. 50000" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none">
+                        <input type="number" id="p-goal" placeholder="e.g. 50000" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Owner / Lead</label>
-                        <input type="text" id="p-owner" placeholder="Full name" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none" required>
+                        <input type="text" id="p-owner" placeholder="Full name" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none" required>
                     </div>
                 </div>
 
                 <div>
                     <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Abstract / Description</label>
-                    <textarea id="p-desc" rows="3" placeholder="Provide a high-level summary..." class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none"></textarea>
+                    <textarea id="p-desc" rows="3" placeholder="Provide a high-level summary..." class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-cyan-500 outline-none"></textarea>
                 </div>
 
                 <div class="pt-4 flex gap-3">
                     <button type="button" onclick="hideCreateModal()" class="flex-1 px-4 py-3 text-sm font-bold text-slate-500 hover:bg-slate-50 rounded-xl transition-all">CANCEL</button>
-                    <button type="submit" class="flex-[2] bg-indigo-600 text-white px-4 py-3 rounded-xl text-sm font-bold shadow-xl hover:bg-indigo-700 transition-all">LAUNCH PROJECT</button>
+                    <button type="submit" class="flex-[2] accent-gradient text-white px-4 py-3 rounded-xl text-sm font-bold shadow-xl shadow-cyan-500/20 hover:opacity-90 transition-all">LAUNCH PROJECT</button>
                 </div>
             </form>
         </div>
@@ -476,11 +478,11 @@
         };
 
         const colors = {
-            'Energies': 'bg-emerald-50 text-emerald-600',
+            'Energies': 'bg-cyan-50 text-cyan-600',
             'Water': 'bg-blue-50 text-blue-600',
-            'Education': 'bg-indigo-50 text-indigo-600',
-            'Health Accessibility': 'bg-red-50 text-red-600',
-            'Startup Assistance': 'bg-purple-50 text-purple-600',
+            'Education': 'bg-slate-50 text-slate-600',
+            'Health Accessibility': 'bg-rose-50 text-rose-600',
+            'Startup Assistance': 'bg-teal-50 text-teal-600',
             'General': 'bg-slate-50 text-slate-600'
         };
 
@@ -526,7 +528,7 @@
                 empty.classList.add('hidden');
                 filtered.forEach(p => {
                     const card = document.createElement('div');
-                    card.className = "bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-indigo-200 transition-all cursor-pointer group";
+                    card.className = "bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-cyan-200 transition-all cursor-pointer group";
                     card.onclick = () => viewProject(p.id);
 
                     const progress = p.funding_goal > 0 ? Math.min(100, (p.current_funding / p.funding_goal) * 100) : 0;
@@ -535,21 +537,21 @@
 
                     card.innerHTML = `
                         <div class="flex justify-between items-start mb-4">
-                            <div class="p-2.5 ${catColor} rounded-xl group-hover:scale-110 transition-transform">
+                            <div class="p-2.5 ${catColor} rounded-xl group-hover:scale-110 transition-transform shadow-sm">
                                 <i class="fas ${catIcon}"></i>
                             </div>
-                            <span class="px-2 py-0.5 bg-slate-50 text-slate-500 text-[10px] font-bold uppercase rounded">${p.region}</span>
+                            <span class="px-2 py-0.5 bg-slate-100 text-slate-600 text-[10px] font-bold uppercase rounded tracking-wider">${p.region}</span>
                         </div>
-                        <h3 class="font-bold text-slate-800 mb-1 group-hover:text-indigo-600 transition-colors">${p.name}</h3>
-                        <p class="text-xs text-slate-500 line-clamp-2 mb-6">${p.description || 'No description provided.'}</p>
+                        <h3 class="font-bold text-slate-900 mb-1 group-hover:text-cyan-600 transition-colors">${p.name}</h3>
+                        <p class="text-xs text-slate-500 line-clamp-2 mb-6 leading-relaxed">${p.description || 'No description provided.'}</p>
 
                         <div class="mt-auto">
                             <div class="flex justify-between text-[10px] font-bold mb-1.5">
-                                <span class="text-slate-400">FUNDING PROGRESS</span>
-                                <span class="text-indigo-600">${Math.round(progress)}%</span>
+                                <span class="text-slate-400 tracking-widest">FUNDING</span>
+                                <span class="text-cyan-600">${Math.round(progress)}%</span>
                             </div>
                             <div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
-                                <div class="bg-indigo-600 h-full rounded-full" style="width: ${progress}%"></div>
+                                <div class="bg-cyan-600 h-full rounded-full" style="width: ${progress}%"></div>
                             </div>
                             <div class="flex justify-between items-center mt-4 pt-4 border-t border-slate-50">
                                 <div class="flex -space-x-2">
@@ -616,7 +618,7 @@
             container.innerHTML = list.map(c => `
                 <div class="flex justify-between items-center bg-slate-50 p-3 rounded-xl border border-slate-100">
                     <div class="flex items-center gap-3">
-                        <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 font-bold text-xs">${c.charAt(0)}</div>
+                        <div class="w-8 h-8 rounded-full bg-cyan-100 flex items-center justify-center text-cyan-600 font-bold text-xs">${c.charAt(0)}</div>
                         <span class="text-sm font-medium text-slate-700">${c}</span>
                     </div>
                     <span class="text-[10px] font-bold text-slate-400 uppercase">Member</span>
@@ -713,7 +715,7 @@
             document.getElementById(`tab-${tabId}`).classList.remove('hidden');
 
             document.querySelectorAll('.tab-btn').forEach(btn => {
-                if (btn.textContent.toLowerCase().includes(tabId)) {
+                if (btn.textContent.toLowerCase().replace(/ & /g, '').includes(tabId.replace(/ & /g, ''))) {
                     btn.classList.add('active');
                 } else {
                     btn.classList.remove('active');
